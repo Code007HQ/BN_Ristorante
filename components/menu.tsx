@@ -45,12 +45,8 @@ export default function Menu() {
                   alt={dish.name}
                   className="w-full h-full object-cover group-hover:scale-105 transition duration-500"
                   fill
+                  sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 25vw"
                 />
-                {/* <img
-                  src={dish.image || "/placeholder.svg"}
-                  alt={dish.name}
-                  className="w-full h-full object-cover group-hover:scale-105 transition duration-500"
-                /> */}
               </div>
               <h3 className="text-lg font-serif font-bold text-primary mb-2">
                 {dish.name}

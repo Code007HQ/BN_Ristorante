@@ -1,3 +1,5 @@
+import Image from "next/image";
+
 export default function About() {
   return (
     <section id="about" className="py-20 md:py-32 bg-background">
@@ -5,11 +7,18 @@ export default function About() {
         <div className="grid md:grid-cols-2 gap-12 lg:gap-20 items-center">
           {/* Image */}
           <div className="order-2 md:order-1">
-            <img
+            <Image
+              src="/italian-chef-marco-cooking-in-restaurant-kitchen.jpg"
+              alt="Chef Marco Valentini"
+              width={800}
+              height={600}
+              className="w-full h-96 object-cover rounded-sm shadow-lg"
+            />
+            {/* <img
               src="/italian-chef-marco-cooking-in-restaurant-kitchen.jpg"
               alt="Chef Marco Valentini"
               className="w-full h-96 object-cover rounded-sm shadow-lg"
-            />
+            /> */}
           </div>
 
           {/* Content */}
